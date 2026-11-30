@@ -1,0 +1,39 @@
+# Ambientes virtuais e caches Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Dados e artefatos operacionais pesados
+*.zip
+*.parquet
+*.gpkg
+*.shp
+*.shx
+*.dbf
+*.prj
+*.cpg
+dados/
+resultados/
+
+# Perfis e logs locais de sessão
+profiles/*.json
+!profiles/default_example.json
+logs/
+*.log
+
+# Relatórios temporários gerados em raiz
+relatorio_*.csv
+relatorio_*.pdf
+resumo_*.txt
+resultados_entrada.json
+resultados_saida.json
+validacao_gtfs_entrada_*.csv
+
+# Segredos Streamlit e configs de IDE
+.streamlit/secrets.toml
+.vscode/
+.DS_Store
+Thumbs.db

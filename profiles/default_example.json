@@ -1,0 +1,10 @@
+{
+    "nome_perfil": "Estudo Padrao SMTR",
+    "BASE_DADOS": "C:/R_SMTR/dados",
+    "BASE_RESULTADOS": "C:/R_SMTR/resultados",
+    "ano_gtfs": "2026",
+    "mes_gtfs": "11",
+    "estudo_gtfs": "04",
+    "gtfs_processar": "sppo",
+    "descricao": "Perfil padrao de operacao quinzenal SPPO/BRT/Rio"
+}

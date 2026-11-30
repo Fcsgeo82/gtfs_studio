@@ -1,0 +1,107 @@
+[server]
+address = "0.0.0.0"
+port = 8502
+maxUploadSize = 1024
+enableStaticServing = true
+
+[browser]
+gatherUsageStats = false
+
+[client]
+toolbarMode = "minimal"
+showSidebarNavigation = true
+
+[theme]
+base = "dark"
+font = "'IBM Plex Sans':https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&display=swap"
+headingFont = "'IBM Plex Sans':https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@600;700&display=swap"
+codeFont = "'JetBrains Mono':https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&display=swap"
+baseFontSize = 14
+baseFontWeight = 400
+codeFontSize = "13px"
+codeFontWeight = 400
+metricValueFontSize = "26px"
+metricValueFontWeight = 600
+headingFontSizes = ["28px", "22px", "18px", "15px", "14px", "12px"]
+headingFontWeights = [700, 600, 600, 600, 500, 500]
+baseRadius = "6px"
+buttonRadius = "6px"
+showWidgetBorder = true
+showSidebarBorder = true
+linkUnderline = false
+chartCategoricalColors = ["#3B82F6", "#10B981", "#F59E0B", "#8B5CF6", "#EC4899", "#06B6D4", "#EF4444"]
+chartSequentialColors = ["#EFF6FF", "#DBEAFE", "#BFDBFE", "#93C5FD", "#60A5FA", "#3B82F6", "#2563EB", "#1D4ED8", "#1E40AF", "#1E3A8A"]
+
+# ============================================================================
+# MODO PADRÃO: DARK "CONTROL ROOM"
+# ============================================================================
+[theme.dark]
+primaryColor = "#3B82F6"
+backgroundColor = "#0B0F17"
+secondaryBackgroundColor = "#131A26"
+textColor = "#E2E8F0"
+linkColor = "#60A5FA"
+codeTextColor = "#93C5FD"
+codeBackgroundColor = "#090D14"
+borderColor = "#1E293B"
+dataframeBorderColor = "#1E293B"
+dataframeHeaderBackgroundColor = "#131A26"
+greenColor = "#10B981"
+greenBackgroundColor = "#064E3B"
+greenTextColor = "#6EE7B7"
+orangeColor = "#F59E0B"
+orangeBackgroundColor = "#78350F"
+orangeTextColor = "#FCD34D"
+redColor = "#EF4444"
+redBackgroundColor = "#7F1D1D"
+redTextColor = "#FCA5A5"
+blueColor = "#3B82F6"
+blueBackgroundColor = "#1E3A8A"
+blueTextColor = "#93C5FD"
+violetColor = "#8B5CF6"
+grayColor = "#64748B"
+
+[theme.dark.sidebar]
+primaryColor = "#3B82F6"
+backgroundColor = "#070A10"
+secondaryBackgroundColor = "#111827"
+codeBackgroundColor = "#0B0F17"
+textColor = "#CBD5E1"
+borderColor = "#1E293B"
+
+# ============================================================================
+# MODO ALTERNATIVO: LIGHT "EDITORIAL TÉCNICO"
+# ============================================================================
+[theme.light]
+primaryColor = "#1D4ED8"
+backgroundColor = "#F8FAFC"
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#0F172A"
+linkColor = "#1D4ED8"
+codeTextColor = "#1E3A8A"
+codeBackgroundColor = "#F1F5F9"
+borderColor = "#CBD5E1"
+dataframeBorderColor = "#CBD5E1"
+dataframeHeaderBackgroundColor = "#F1F5F9"
+greenColor = "#059669"
+greenBackgroundColor = "#D1FAE5"
+greenTextColor = "#065F46"
+orangeColor = "#D97706"
+orangeBackgroundColor = "#FEF3C7"
+orangeTextColor = "#92400E"
+redColor = "#DC2626"
+redBackgroundColor = "#FEE2E2"
+redTextColor = "#991B1B"
+blueColor = "#1D4ED8"
+blueBackgroundColor = "#DBEAFE"
+blueTextColor = "#1E40AF"
+violetColor = "#7C3AED"
+grayColor = "#475569"
+
+[theme.light.sidebar]
+primaryColor = "#3B82F6"
+backgroundColor = "#0F172A"
+secondaryBackgroundColor = "#1E293B"
+codeBackgroundColor = "#090D16"
+textColor = "#F1F5F9"
+borderColor = "#334155"
